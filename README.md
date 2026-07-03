@@ -8,7 +8,7 @@
 ## 🌐 官方入口
 
 - 🌍 [纸巾云PaperCloud官网（需代理访问）:](https://papercloud.pro/#/register?code=Qpzmcbue)
-- [纸巾云PaperCloud 🇨🇳 国内直连入口：]: (https://okt.getpapercloud.xyz/#/register?code=Qpzmcbue)
+- [纸巾云PaperCloud 🇨🇳 国内直连入口：](https://okt.getpapercloud.xyz/#/register?code=Qpzmcbue)
 
 ---
 
@@ -126,6 +126,6 @@ VPN替代｜科学上网工具｜SS节点｜Shadowsocks订阅｜机场推荐｜�
 ## 🌐 纸巾云PaperCloud 官方入口
 
 - 🌍 [纸巾云PaperCloud官网（需代理访问）:](https://papercloud.pro/#/register?code=Qpzmcbue)
-- [纸巾云PaperCloud 🇨🇳 国内直连入口：]: (https://okt.getpapercloud.xyz/#/register?code=Qpzmcbue)
+- [纸巾云PaperCloud 🇨🇳 国内直连入口：](https://okt.getpapercloud.xyz/#/register?code=Qpzmcbue)
 
 感谢你的支持 🙌
