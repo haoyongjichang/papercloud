@@ -129,3 +129,5 @@ VPN替代｜科学上网工具｜SS节点｜Shadowsocks订阅｜机场推荐｜�
 - [纸巾云PaperCloud 🇨🇳 国内直连入口：](https://a.ggddxx.com/?s=papercloud)
 如果访问不了，可以[点击此处](https://ggddxx.com/)查看其他可用机场。
 感谢你的支持 🙌
+
+更新日期：2026年12月21日
